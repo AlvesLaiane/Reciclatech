@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: solid 1px #B4AEAE;
+    height: 60px;
+    max-width: 1106px;
+    margin: 30px auto;
+    padding: 31px 39px 50px 31px;
+    align-items: center;
+
+
+    .div-navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 33px;
+    }
+
+    .navbar-links {
+        display: flex;
+        justify-content: space-between;
+        gap: 33px;
+        list-style: none;
+    }
+
+    .navbar-text {
+        text-decoration: none;
+        font-family: 'Poppins', sans-serif;
+        font-size: 16px;
+        color: #4B5563;
+    }
+
+    .button-navbar {
+        width: 189px;
+        height: 60px;
+        border-radius: 6px;
+        border: 1px solid;
+        font-family: 'Poppins', sans-serif;
+        font-size: 16px;
+        background-color: #16A34A;
+        color: #FFFFFF;
+        cursor: pointer;
+
+        &:hover {
+            background-color: #21C05C;
+        }
+    }
+
+}
+
+main{
+   .hero_content{
+    display: flex;
+    justify-content: center;
+   
+  .texto_eletronicos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 55px 20px 40px 54px ;
+
+    h1{
+        font-family: 'Poppins', sans-serif;
+        font-size: 60px;
+        font-weight: 700;
+        color: #1F2937;
+        line-height: 130%;
+        max-width: 668px;
+        margin-bottom: 25PX;
+    }
+    h4{
+        font-family:'inter' sans-serif;
+        font-size: 20px;
+        color: #4B5563;
+        line-height: 100%;
+        max-width: 678px;
+        margin-bottom: 30px;
+    }
+    .hero_content_btn{
+        display: flex;
+        gap: 43px;
+
+    }
+        button{
+        width: 189.81px;
+        height: 62px;
+        border-radius: 6px;
+        border: 1px solid;
+        font-family: 'poppins' sans-serif;
+        font-size: 16px;
+        gap: 10px;
+    }
+.button_Doar{
+    background-color: #16A34A;
+    color: #FFFFFF;
+
+}
+.button_Adquirir{
+    background-color: #FFFFFF;
+    color: #2563EB;
+}
+  }
+
+ }
+
+}
+.dados{
+    border: solid;
+    background-color: #F3F5F8;
+    display: flex;
+    justify-content: space-around;
+    height: 20vh;
+    align-items: 
+
+   h1{
+    color: #16A34A;
+   }
+
+    p{
+     color: #4B5563;
+    }
+}
+@media (max-width: 700px) {
+    header {
+        display: flex;
+        flex-direction: column;
+        width: 95%;
+        padding: 31px 0px 100px 31px;
+        gap: 10px;
+
+
+        .navbar-img {
+            justify-self: left;
+            align-self: flex-start;
+        }
+
+        .navbar-links {
+            gap: 8px;
+        }
+
+        .navbar-text {
+            font-size: 10px;
+        }
+
+        .button-navbar {
+            width: 130px;
+            height: 40px;
+            font-size: 10px;
+        }
+
+    }
+}
